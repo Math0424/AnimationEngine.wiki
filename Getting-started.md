@@ -30,7 +30,7 @@ KEYWORD:
 The Body:
 Whenever I refer to "the body" of something I am referring to something contained usually inside two curly brackets, such as { }
 
-# Getting started 
+# Creating the files
 
 This is not a guide on how to create modded blocks, so from here forth I will assume you have a working block mod.
 
