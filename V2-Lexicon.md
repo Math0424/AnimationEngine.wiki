@@ -63,19 +63,42 @@
 * .ceiling(**Value**)
 * .makevector(**x**, **y**, **z**)
 
-#### **block**
-* .delay(**Value**)
-* .null(**Value**)
-* .poweron()
-* .poweroff()
-
 #### **api**
 * .log(**Value**)
 * .startloop(**FunctionName**, **LoopDelay**, **LoopCount**)
 * .stoploop(**FunctionName**)
 
+#### **block**
+* .delay(**Value**)
+* .poweron()
+* .poweroff()
+* .translate(**PositionVector**, **Time**, **Lerp**)
+* .rotate(**AxisVector**, **Speed**, **Time**)
+* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .spin(**Vector**, **Speed**, **Time**)
+* .vibrate(**Scale**, **Time**)
+* .reset()
+* .resetpos()
+* .setresetpos()
+* .toggledoor()
+* .closedoor()
+* .opendoor()
+* .togglelock()
+* .lockoff()
+* .lockon()
+* .pilottranslate(**PositionVector**, **Time**, **Lerp**)
+* .pilotrotate(**AxisVector**, **Speed**, **Time**)
+* .pilotrotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .pilotspin(**Vector**, **Speed**, **Time**)
+* .pilotvibrate(**Scale**, **Time**)
+* .pilotreset()
+* .pilotresetpos()
+* .pilotsetresetpos()
+
 #### **subpart**
 * .delay(**Value**)
+* .scale(**Vector**)
+* .setvisible(**bool**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Speed**, **Time**)
 * .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
@@ -85,13 +108,23 @@
 * .resetpos()
 * .setresetpos()
 
-#### **block**
-* .delay(**Value**)
-* .translate(**PositionVector**, **Time**, **Lerp**)
-* .rotate(**AxisVector**, **Speed**, **Time**)
-* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
-* .spin(**Vector**, **Speed**, **Time**)
-* .vibrate(**Scale**, **Time**)
-* .reset()
-* .resetpos()
-* .setresetpos()
+#### **emitter**
+* .playparticle(**particleName**, **scale**, **life**, **vectorScale**, **r**, **g**, **b**)
+* .playparticle(**particleName**, **scale**, **life**, **vectorScale**)
+* .playparticle(**particleName**, **scale**, **life**)
+* .stopparticle()
+* .playsound(**soundID**)
+* .stopsound()
+
+#### **button**
+* .enabled(**bool**)
+* .interactable(**bool**)
+
+#### **emissive**
+* .setcolor(**r**, **g**, **b**, **brightness**)
+
+#### **light**
+* .setcolor(**r**, **g**, **b**)
+* .togglelight()
+* .lightoff()
+* .lighton()
