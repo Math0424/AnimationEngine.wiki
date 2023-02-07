@@ -1,6 +1,14 @@
+# Objects
+
+#### **subpart(SubpartName)**
+#### **button(SubpartName, DummyName)**
+#### **emissive(EmissiveMaterialID)**
+#### **emitter(DummyName)**
+#### **light(DummyName, Radius)**
+
 # Actions
 
-#### **button(KEWRD)**
+#### **button(KEWRD, KEWRD)**
 * pressed(KEWRD)
 
 #### **block()**
@@ -61,6 +69,7 @@
 * .min(**a**, **b**)
 * .floor(**Value**)
 * .ceiling(**Value**)
+* .random()
 * .makevector(**x**, **y**, **z**)
 
 #### **api**
@@ -108,6 +117,21 @@
 * .resetpos()
 * .setresetpos()
 
+#### **button**
+* .delay(**Value**)
+* .enabled(**bool**)
+* .interactable(**bool**)
+* .scale(**Vector**)
+* .setvisible(**bool**)
+* .translate(**PositionVector**, **Time**, **Lerp**)
+* .rotate(**AxisVector**, **Speed**, **Time**)
+* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .spin(**Vector**, **Speed**, **Time**)
+* .vibrate(**Scale**, **Time**)
+* .reset()
+* .resetpos()
+* .setresetpos()
+
 #### **emitter**
 * .playparticle(**particleName**, **scale**, **life**, **vectorScale**, **r**, **g**, **b**)
 * .playparticle(**particleName**, **scale**, **life**, **vectorScale**)
@@ -115,10 +139,6 @@
 * .stopparticle()
 * .playsound(**soundID**)
 * .stopsound()
-
-#### **button**
-* .enabled(**bool**)
-* .interactable(**bool**)
 
 #### **emissive**
 * .setcolor(**r**, **g**, **b**, **brightness**)
