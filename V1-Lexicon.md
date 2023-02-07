@@ -1,6 +1,6 @@
 Below is the calls that you can call on certain types of Object
 
-V1 will not receive the updates that V2 will, I recommend that you use V2 over V1
+**V1 will not receive the updates that V2 will, I recommend that you use V2 over V1**
 
 Block.
 * poweron()
