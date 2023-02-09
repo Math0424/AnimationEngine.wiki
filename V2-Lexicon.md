@@ -39,9 +39,6 @@
 * unlock()
 * readylock()
 
-#### **thruster()**
-* thrust(KEWRD)
-
 # Terminals
 
 #### **slider(INT, STR, FLOAT, FLOAT)**
@@ -103,6 +100,8 @@
 * .pilotreset()
 * .pilotresetpos()
 * .pilotsetresetpos()
+* .currentthrustpercent()
+* .isoccupied()
 
 #### **subpart**
 * .delay(**Value**)
