@@ -83,9 +83,10 @@
 * .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
-* .reset()
-* .resetpos()
 * .setresetpos()
+* .resetpos()
+* .resetrot()
+* .reset()
 * .toggledoor()
 * .closedoor()
 * .opendoor()
@@ -112,10 +113,10 @@
 * .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
-* .reset()
-* .resetpos()
 * .setresetpos()
-* .stop()
+* .resetpos()
+* .resetrot()
+* .reset()
 
 #### **button**
 * .delay(**Value**)
@@ -128,12 +129,13 @@
 * .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
-* .reset()
-* .resetpos()
 * .setresetpos()
-* .stop()
+* .resetpos()
+* .resetrot()
+* .reset()
 
 #### **emitter**
+* .delay(**Value**)
 * .playparticle(**particleName**, **scale**, **life**, **vectorScale**, **r**, **g**, **b**)
 * .playparticle(**particleName**, **scale**, **life**, **vectorScale**)
 * .playparticle(**particleName**, **scale**, **life**)
@@ -142,9 +144,12 @@
 * .stopsound()
 
 #### **emissive**
-* .setcolor(**r**, **g**, **b**, **brightness**)
+* .delay(**Value**)
+* .setcolor(**r**, **g**, **b**, **brightness**, **setAllSubpartColors**)
+* .setsubpartcolor(**actualSubpartName**, **r**, **g**, **b**, **brightness**)
 
 #### **light**
+* .delay(**Value**)
 * .setcolor(**r**, **g**, **b**)
 * .togglelight()
 * .lightoff()
