@@ -67,6 +67,7 @@
 * .floor(**Value**)
 * .ceiling(**Value**)
 * .random()
+* .randomrange(**minVal**, **maxVal**)
 * .makevector(**x**, **y**, **z**)
 
 #### **api**
