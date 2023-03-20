@@ -8,6 +8,29 @@
 
 # Actions
 
+#### **weaponcore()**
+* reloading()
+* firing()
+* tracking()
+* overheated()
+* turnon()
+* turnoff()
+* burstreload()
+* nomagstoload()
+* prefire()
+* emptyongameload()
+* stopfiring()
+* stoptracking()
+* lockdelay()
+* init()
+* homing()
+* targetaligned()
+* whileon()
+* targetranged100()
+* targetranged75()
+* targetranged50()
+* targetranged25()
+
 #### **button(KEWRD, KEWRD)**
 * pressed(KEWRD)
 
@@ -16,6 +39,12 @@
 * built()
 * working()
 * notworking()
+* powerconsumed()
+* powerproduced()
+
+#### **power()**
+* consumed(KEWRD)
+* produced(KEWRD)
 
 #### **production()**
 * startproducing()
