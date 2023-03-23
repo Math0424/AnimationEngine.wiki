@@ -54,9 +54,10 @@ Data/Animation/
 - block2.bsl
 
 main.info
-`Animation block1
-Animation block2`
-
+```
+Animation block1
+Animation block2
+```
 
 See example mod for file layout
 - first subscribe to [[Animated-Cockpits]](https://steamcommunity.com/sharedfiles/filedetails/?id=2900331965) and let steam download it
