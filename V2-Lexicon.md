@@ -39,8 +39,9 @@
 * built()
 * working()
 * notworking()
-* powerconsumed()
-* powerproduced()
+
+#### **inventory()**
+* changed(KEWRD)
 
 #### **power()**
 * consumed(KEWRD)
@@ -70,16 +71,16 @@
 
 # Terminals
 
-#### **slider(INT, STR, FLOAT, FLOAT)**
+#### **slider(INT, STR, STR, FLOAT, FLOAT)**
 * changed(KEWRD)
 
-#### **button(INT, STR)**
+#### **button(INT, STR, STR)**
 * pressed()
 
-#### **onoffswitch(INT, STR, STR, STR)**
+#### **onoffswitch(INT, STR, STR)**
 * changed(KEWRD)
 
-#### **checkbox(INT, STR)**
+#### **checkbox(INT, STR, STR)**
 * changed(KEWRD)
 
 #### **color(INT, STR)**
@@ -95,6 +96,7 @@
 * .min(**a**, **b**)
 * .floor(**Value**)
 * .ceiling(**Value**)
+* .round(**Value**)
 * .random()
 * .randomrange(**minVal**, **maxVal**)
 * .createvector(**x**, **y**, **z**)
@@ -103,6 +105,8 @@
 * .log(**Value**)
 * .startloop(**FunctionName**, **LoopDelay**, **LoopCount**)
 * .stoploop(**FunctionName**)
+* .stopdelays()
+* .assert(**a**, **b**)
 
 #### **block**
 * .delay(**Value**)
@@ -110,8 +114,8 @@
 * .poweroff()
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
-* .rotate(**AxisVector**, **Speed**, **Time**, **Lerp**)
-* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
+* .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
 * .setresetpos()
@@ -126,8 +130,8 @@
 * .lockon()
 * .pilottranslate(**PositionVector**, **Time**, **Lerp**)
 * .pilotscale(**ScaleVector**, **Time**, **Lerp**)
-* .pilotrotate(**AxisVector**, **Speed**, **Time**, **Lerp**)
-* .pilotrotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .pilotrotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
+* .pilotrotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .pilotspin(**Vector**, **Speed**, **Time**)
 * .pilotvibrate(**Scale**, **Time**)
 * .pilotmovetoorigin(**Time**, **Lerp**)
@@ -144,8 +148,8 @@
 * .setmodel(**modelFilePath**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
-* .rotate(**AxisVector**, **Speed**, **Time**, **Lerp**)
-* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
+* .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
 * .movetoorigin(**Time**, **Lerp**)
@@ -162,8 +166,8 @@
 * .setmodel(**modelFilePath**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
-* .rotate(**AxisVector**, **Speed**, **Time**, **Lerp**)
-* .rotatearound(**AxisVector**, **PivotVector**, **Time**, **Lerp**)
+* .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
+* .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
 * .setresetpos()
@@ -184,6 +188,8 @@
 * .delay(**Value**)
 * .setcolor(**r**, **g**, **b**, **brightness**, **setAllSubpartColors**)
 * .setsubpartcolor(**actualSubpartName**, **r**, **g**, **b**, **brightness**)
+* .tocolor(**r**, **g**, **b**, **brightness**, **setAllSubpartColors**, **time**, **lerp**)
+* .subparttocolor(**actualSubpartName**, **r**, **g**, **b**, **brightness**, **time**, **lerp**)
 
 #### **light**
 * .delay(**Value**)
