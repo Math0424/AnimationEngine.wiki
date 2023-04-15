@@ -1,6 +1,7 @@
 available lerps are as follow, to see them visually visit https://easings.net/
 
 
+```
 Instant 
 Linear 
 
