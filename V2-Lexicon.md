@@ -31,7 +31,7 @@
 * targetranged50()
 * targetranged25()
 
-#### **button(KEWRD, KEWRD)**
+#### **button(KEWRD)**
 * pressed(KEWRD)
 
 #### **block()**
@@ -170,6 +170,7 @@
 * .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
+* .movetoorigin(**Time**, **Lerp**)
 * .setresetpos()
 * .resetpos()
 * .resetrot()
