@@ -56,6 +56,9 @@
 * arrive()
 * leave()
 
+#### **shiptool()**
+* activated(KEWRD)
+
 #### **door()**
 * open()
 * close()
@@ -107,6 +110,8 @@
 * .stoploop(**FunctionName**)
 * .stopdelays()
 * .assert(**a**, **b**)
+* .getpositiondelta()
+* .getrotation()
 
 #### **block**
 * .delay(**Value**)
