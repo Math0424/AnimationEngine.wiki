@@ -36,6 +36,12 @@ An example of a header would be
 @Version 1
 ```
 
+If you are using WeaponCore events you need to use the header
+```java
+@Weaponcore [gunId]
+```
+Simply adding this to the headers will enable the WeaponCore related events, the GunID will normally be 0 unless your block has multiple gun AI's on it
+
 # The Objects
 
 Objects are subparts or dummys that have special attributes.
