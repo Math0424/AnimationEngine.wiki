@@ -114,7 +114,7 @@
 * .stopdelays()
 * .assert(**a**, **b**)
 * .getinputposition()
-* .getrotation()
+* .getinputrotation()
 
 #### **block**
 * .delay(**Value**)
