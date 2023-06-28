@@ -33,6 +33,7 @@
 
 #### **button(KEWRD)**
 * pressed(KEWRD)
+* hovering(KEWRD)
 
 #### **block()**
 * create()
@@ -106,11 +107,13 @@
 
 #### **api**
 * .log(**Value**)
+* .startloop(**FunctionName**, **LoopDelay**, **LoopCount**, **DelayTime**)
 * .startloop(**FunctionName**, **LoopDelay**, **LoopCount**)
 * .stoploop(**FunctionName**)
+* .delayfunction(**FunctionName**, **FunctionDelay**)
 * .stopdelays()
 * .assert(**a**, **b**)
-* .getpositiondelta()
+* .getinputposition()
 * .getrotation()
 
 #### **block**
@@ -146,11 +149,13 @@
 * .currentthrustpercent()
 * .isoccupied()
 * .productionitemmodel()
+* .isnpcgrid()
 
 #### **subpart**
 * .delay(**Value**)
 * .setvisible(**bool**)
 * .setmodel(**modelFilePath**)
+* .setemissive(**materialName**, **r**, **g**, **b**, **a**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
@@ -169,6 +174,7 @@
 * .interactable(**bool**)
 * .setvisible(**bool**)
 * .setmodel(**modelFilePath**)
+* .setemissive(**materialName**, **r**, **g**, **b**, **a**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
