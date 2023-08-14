@@ -38,6 +38,7 @@
 #### **block()**
 * create()
 * built()
+* damaged()
 * working()
 * notworking()
 
@@ -118,8 +119,6 @@
 
 #### **block**
 * .delay(**Value**)
-* .poweron()
-* .poweroff()
 * .translate(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
@@ -130,12 +129,6 @@
 * .resetpos()
 * .resetrot()
 * .reset()
-* .toggledoor()
-* .closedoor()
-* .opendoor()
-* .togglelock()
-* .lockoff()
-* .lockon()
 * .pilottranslate(**PositionVector**, **Time**, **Lerp**)
 * .pilotscale(**ScaleVector**, **Time**, **Lerp**)
 * .pilotrotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
@@ -147,9 +140,32 @@
 * .pilotresetpos()
 * .pilotsetresetpos()
 * .currentthrustpercent()
-* .isoccupied()
 * .productionitemmodel()
-* .isnpcgrid()
+* .isoccupied()
+* .isworking()
+* .isfunctional()
+* .poweron()
+* .poweroff()
+* .toggledoor()
+* .closedoor()
+* .opendoor()
+* .togglelock()
+* .lockoff()
+* .lockon()
+
+#### **grid**
+* .isnpc()
+* .getatmosphericdensity()
+* .getspeed()
+* .getnaturalgravity()
+* .geth2fuel()
+* .geto2fuel()
+
+#### **weaponcore**
+* .getactiveammo()
+* .getheatlevel()
+* .getshotsfired()
+* .isshooting()
 
 #### **subpart**
 * .delay(**Value**)
