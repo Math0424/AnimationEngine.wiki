@@ -114,6 +114,8 @@
 * .delayfunction(**FunctionName**, **FunctionDelay**)
 * .stopdelays()
 * .assert(**a**, **b**)
+* .getlargegridmaxspeed()
+* .getsmallgridmaxspeed()
 * .getinputposition()
 * .getinputrotation()
 
@@ -144,6 +146,7 @@
 * .isoccupied()
 * .isworking()
 * .isfunctional()
+* .getgasfilledratio()
 * .poweron()
 * .poweroff()
 * .toggledoor()
@@ -156,6 +159,8 @@
 #### **grid**
 * .isnpc()
 * .getatmosphericdensity()
+* .getplanetaltitude()
+* .getplanetmaxaltitude()
 * .getspeed()
 * .getnaturalgravity()
 * .geth2fuel()
