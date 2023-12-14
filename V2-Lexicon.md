@@ -1,5 +1,6 @@
 # Objects
 
+#### **xmlscript(ScriptPath)**
 #### **subpart(SubpartName)**
 #### **button(SubpartName, DummyName)**
 #### **emissive(EmissiveMaterialID)**
@@ -7,6 +8,18 @@
 #### **light(DummyName, Radius)**
 
 # Actions
+
+#### **toolcore()**
+* functional()
+* powered()
+* enabled()
+* activated()
+* leftclick()
+* rightclick()
+* click()
+* firing()
+* hit()
+* rayhit()
 
 #### **weaponcore()**
 * reloading()
@@ -147,6 +160,9 @@
 * .isworking()
 * .isfunctional()
 * .getgasfilledratio()
+* .isarmed()
+* .iscountingdown()
+* .detonationtime()
 * .poweron()
 * .poweroff()
 * .toggledoor()
@@ -160,11 +176,13 @@
 * .isnpc()
 * .getatmosphericdensity()
 * .getplanetaltitude()
+* .getplanetgroundaltitude()
 * .getplanetmaxaltitude()
 * .getspeed()
 * .getnaturalgravity()
 * .geth2fuel()
 * .geto2fuel()
+* .getfuel(**fuelString**)
 
 #### **weaponcore**
 * .getactiveammo()
@@ -172,14 +190,21 @@
 * .getshotsfired()
 * .isshooting()
 
+#### **xmlscript**
+* .run(**AnimationId**)
+* .stop()
+* .reset()
+
 #### **subpart**
 * .delay(**Value**)
 * .setvisible(**bool**)
 * .setmodel(**modelFilePath**)
 * .setemissive(**materialName**, **r**, **g**, **b**, **a**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
+* .translaterelative(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
+* .rotaterelative(**AxisVector**, **Angle**, **Time**, **Lerp**)
 * .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
 * .spin(**Vector**, **Speed**, **Time**)
 * .vibrate(**Scale**, **Time**)
@@ -197,6 +222,7 @@
 * .setmodel(**modelFilePath**)
 * .setemissive(**materialName**, **r**, **g**, **b**, **a**)
 * .translate(**PositionVector**, **Time**, **Lerp**)
+* .translaterelative(**PositionVector**, **Time**, **Lerp**)
 * .scale(**ScaleVector**, **Time**, **Lerp**)
 * .rotate(**AxisVector**, **Angle**, **Time**, **Lerp**)
 * .rotatearound(**AxisVector**, **PivotVector**, **Angle**, **Time**, **Lerp**)
