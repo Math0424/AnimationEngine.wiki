@@ -87,23 +87,6 @@
 * unlock()
 * readylock()
 
-# Terminals
-
-#### **slider(INT, STR, STR, FLOAT, FLOAT)**
-* changed(KEWRD)
-
-#### **button(INT, STR, STR)**
-* pressed()
-
-#### **onoffswitch(INT, STR, STR)**
-* changed(KEWRD)
-
-#### **checkbox(INT, STR, STR)**
-* changed(KEWRD)
-
-#### **color(INT, STR)**
-* changed(KEWRD)
-
 # Libraries
 
 #### **math**
