@@ -5,6 +5,9 @@
 #### **button(SubpartName, DummyName)**
 #### **emissive(EmissiveMaterialID)**
 #### **emitter(DummyName)**
+#### **light(DummyName, Radius, EnableFlare, falloff, intensity)**
+#### **light(DummyName, Radius, EnableFlare, falloff)**
+#### **light(DummyName, Radius, EnableFlare)**
 #### **light(DummyName, Radius)**
 
 # Actions
@@ -114,6 +117,7 @@
 * .getsmallgridmaxspeed()
 * .getinputposition()
 * .getinputrotation()
+* .iscontrollingentity()
 
 #### **block**
 * .delay(**Value**)
@@ -157,6 +161,7 @@
 
 #### **grid**
 * .isnpc()
+* .iscontrolled()
 * .getatmosphericdensity()
 * .getplanetaltitude()
 * .getplanetgroundaltitude()
