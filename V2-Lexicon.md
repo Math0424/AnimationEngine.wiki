@@ -104,6 +104,9 @@
 * .random()
 * .randomrange(**minVal**, **maxVal**)
 * .createvector(**x**, **y**, **z**)
+* .and(**a**, **b**)
+* .or(**a**, **b**)
+* .xor(**a**, **b**)
 
 #### **api**
 * .log(**Value**)
@@ -150,6 +153,8 @@
 * .isarmed()
 * .iscountingdown()
 * .detonationtime()
+* .canaccess()
+* .entityhashcode()
 * .poweron()
 * .poweroff()
 * .toggledoor()
